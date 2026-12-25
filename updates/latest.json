@@ -1,31 +1,46 @@
 {
   "assets" : [
     {
-      "ed_signature" : "BZCjMtMaxMz98NuhjcjCbub+id9xdrC1x4uWrshWM+/iaXt97e/ciNpF3bQiNgvJCPxXIb47j0Fs2MZxynjfAw==",
-      "name" : "Notchy-0.1.0.zip",
-      "url" : "https://github.com/jnjambrin0/notchy-updates/releases/download/v0.1.0/Notchy-0.1.0.zip"
+      "ed_signature" : "0u1H8aiTuXyCs7uhT1XbMzqnCFsSwhEawLeUBVgY1aeBNmDROXRsZadN3c7RYWJ1hqzbWDzYF2KPMu/bs2roBg==",
+      "name" : "Notchy-0.1.1.zip",
+      "url" : "https://github.com/jnjambrin0/notchy-updates/releases/download/v0.1.1/Notchy-0.1.1.zip"
     }
   ],
-  "build_number" : 1,
-  "id" : 1,
+  "build_number" : 2,
+  "id" : 2,
   "minimum_system_version" : "15.0",
-  "name" : "Notchy 0.1.0",
+  "name" : "Notchy 0.1.1",
   "prerelease" : false,
-  "published_at" : "2026-12-25T16:54:07Z",
+  "published_at" : "2026-12-25T21:35:00Z",
   "sections" : [
     {
       "items" : [
-        "Primera versión publicada: a partir de aquí, Notchy se actualiza sola."
+        "Se instala desde un DMG: arrastra Notchy a Aplicaciones y ábrela desde ahí para que pueda actualizarse sola."
       ],
       "marker" : "📣"
     },
     {
       "items" : [
-        "Busca versiones nuevas al arrancar y cada seis horas, y las instala cuando el notch no está en uso o al salir.",
-        "«Check Updates...» al final de los ajustes generales y «Update Now...» en el menú de la barra cuando hay una versión nueva."
+        "Distintivo «Format» en Now Playing: Dolby Atmos y sin pérdida, desde macOS 26.",
+        "La marca de explícito también con Spotify.",
+        "Los permisos se piden desde un popover en el candado de cada opción, como en Alcove.",
+        "Los calendarios de cumpleaños y las suscripciones llevan su icono en la lista de calendarios.",
+        "La ayuda de las opciones se abre al dejar el puntero encima."
       ],
       "marker" : "✨"
+    },
+    {
+      "items" : [
+        "Volumen con Decibel: el 90 % sale en rosa y el porcentaje se redondea como en Alcove.",
+        "«Show Device» con los altavoces del Mac enseña el altavoz; EarPods por USB-C y Studio Display se reconocen.",
+        "La barra y el resplandor del indicador de volumen y brillo, iguales a los de Alcove.",
+        "«Hide media title extras» quita lo que va entre paréntesis y corchetes.",
+        "Cada panel de ajustes enseña solo las opciones que tocan según lo que esté encendido y los permisos dados.",
+        "Después de la bienvenida, Notchy pide permiso para controlar Music o Spotify la primera vez que suenan.",
+        "El aviso de la hora de salir, el calendario y el aviso de Concentración se comportan como en Alcove."
+      ],
+      "marker" : "🐞"
     }
   ],
-  "tag_name" : "0.1.0"
+  "tag_name" : "0.1.1"
 }
