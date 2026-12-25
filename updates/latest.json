@@ -1,0 +1,31 @@
+{
+  "assets" : [
+    {
+      "ed_signature" : "BZCjMtMaxMz98NuhjcjCbub+id9xdrC1x4uWrshWM+/iaXt97e/ciNpF3bQiNgvJCPxXIb47j0Fs2MZxynjfAw==",
+      "name" : "Notchy-0.1.0.zip",
+      "url" : "https://github.com/jnjambrin0/notchy-updates/releases/download/v0.1.0/Notchy-0.1.0.zip"
+    }
+  ],
+  "build_number" : 1,
+  "id" : 1,
+  "minimum_system_version" : "15.0",
+  "name" : "Notchy 0.1.0",
+  "prerelease" : false,
+  "published_at" : "2026-12-25T16:54:07Z",
+  "sections" : [
+    {
+      "items" : [
+        "Primera versión publicada: a partir de aquí, Notchy se actualiza sola."
+      ],
+      "marker" : "📣"
+    },
+    {
+      "items" : [
+        "Busca versiones nuevas al arrancar y cada seis horas, y las instala cuando el notch no está en uso o al salir.",
+        "«Check Updates...» al final de los ajustes generales y «Update Now...» en el menú de la barra cuando hay una versión nueva."
+      ],
+      "marker" : "✨"
+    }
+  ],
+  "tag_name" : "0.1.0"
+}
